@@ -1,0 +1,36 @@
+# Locked model pool and baseline routing strategies.
+# Do not change once experiments begin — see docs/roadmap.md for change-control process.
+# Pin exact dated model versions before the evaluation phase starts (these are placeholders).
+
+local:
+  - name: llama-3.1-8b
+    provider: ollama
+    version: "pin-exact-version-before-eval"
+  - name: qwen-3-8b
+    provider: ollama
+    version: "pin-exact-version-before-eval"
+
+cloud:
+  - name: claude-sonnet
+    provider: anthropic
+    version: "pin-exact-dated-model-string-before-eval"
+  - name: gpt-5
+    provider: openai
+    version: "pin-exact-dated-model-string-before-eval"
+  - name: amazon-nova-pro
+    provider: bedrock
+    version: "pin-exact-dated-model-string-before-eval"
+
+baselines:
+  - random
+  - cheapest_always
+  - best_always
+  - confidence_threshold_static
+  - routellm   # best-effort if reproducible; flag clearly in results if not achievable
+
+camr_variants:
+  - camr_full
+  - camr_minus_bandit        # static utility weights
+  - camr_minus_conformal     # raw/tuned threshold instead of conformal risk control
+  - camr_minus_privacy_term
+  - camr_minus_mondrian      # single global threshold instead of subgroup-specific
