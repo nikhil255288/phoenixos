@@ -52,7 +52,7 @@ Status
 Getting Started (local dev)
 ```bash
 # Clone and enter
-git clone https://github.com/<your-username>/phoenixos.git
+git clone https://github.com/nikhil255288/phoenixos.git
 cd phoenixos
 
 # Set up Python environment
@@ -78,8 +78,7 @@ Full phased plan (infrastructure phases, the CAMR contribution, benchmark design
 Research Statement
 For academic outreach / RA-GA context, see `docs/research_statement.md`.
 ---
-License
-[Choose and add: MIT / Apache 2.0 recommended for research code you want others to build on]
+License MIT 
 Citation
 ```bibtex
 @misc{phoenixos2026,
