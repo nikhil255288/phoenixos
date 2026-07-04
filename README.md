@@ -84,9 +84,9 @@ Citation
 ```bibtex
 @misc{phoenixos2026,
   title  = {PhoenixOS: Confidence- and Risk-Calibrated Routing for Multi-Agent Systems},
-  author = {[Your Name]},
+  author = Nikhil Teja,
   year   = {2026},
   note   = {Work in progress},
-  url    = {https://github.com/<your-username>/phoenixos}
+  url    = {https://github.com/nikhil255288/phoenixos}
 }
 ```
